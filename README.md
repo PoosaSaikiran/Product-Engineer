@@ -5,7 +5,5 @@ n
 n
 n
 n
-n
-g
-c
+hc
 vv
