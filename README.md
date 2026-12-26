@@ -6,7 +6,7 @@ g
 g
 hh
 hhh
-hh
+hhh
 h
 h
 h
